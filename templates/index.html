@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Migraine Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Migraine Prediction</h1>
+
+        <form method="POST">
+
+            <input type="number" name="Age" placeholder="Age" required>
+            <input type="number" name="Duration" placeholder="Duration" required>
+            <input type="number" name="Frequency" placeholder="Frequency" required>
+            <input type="number" name="Location" placeholder="Location" required>
+            <input type="number" name="Character" placeholder="Character" required>
+            <input type="number" name="Intensity" placeholder="Intensity" required>
+
+            <button type="submit">Predict</button>
+
+        </form>
+
+        {% if prediction %}
+        <h2>{{ prediction }}</h2>
+        {% endif %}
+    </div>
+
+</body>
+
+</html>
